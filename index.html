@@ -1,0 +1,143 @@
+
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>student registration form</title>
+<style>
+#heading{
+background-color:lightgrey;
+color:darkblue;
+font-size:30px;
+font-family:arial sans sarif;
+text-align:center;
+}
+table{
+margin-left:450px;
+width:500px;
+background-color:lightblue;
+}
+td{
+height:50px;
+text-align:left;
+padding:15px;
+}
+tr{
+margin-left:10px;
+padding:10px;
+}
+#button{
+color:white;
+background-color:green;
+font-size:20px;
+font-weight:bold;
+text-transform:uppercase;
+border-radius:10px;
+cursor:pointer;
+}
+.label{
+font-size:20px;
+}
+.input{
+font-size:15px;
+}
+</style>
+</head>
+<body>
+<h2 id="heading"> - - - STUDENT REGESTRATION FORM - - -</h2>
+<form>
+<table border="2px">
+<tbody><tr>
+<td><label class="label">FIRST NAME</label></td>
+<td><input type="text" class="input" name="student name" placeholder="enter your first name" required=""></td>
+</tr>
+<tr>
+<td><label class="label">LAST NAME</label></td>
+<td><input type="text" class="input" name="student name" placeholder="enter your last name" required=""></td>
+</tr>
+<tr>
+<td><label class="label">EMAIL</label></td>
+<td><input type="email" class="input" name="student" email="" placeholder="enter your email" required=""></td>
+</tr>
+<tr>
+<td><label class="label">D/O/B</label></td>
+<td><input type="date" class="input" name="birth" required=""></td>
+</tr>
+<tr>
+<td><label class="label">GENDER</label></td>
+<td><input type="radio" name="gender" required="">male
+<input type="radio" name="gender" required="">female</td>
+</tr>
+<tr>
+<td><label class="label">COURSE</label></td>
+<td><select>
+<option>--select course--</option>
+<option>MSC IT</option>
+<option>BE</option>
+<option>BE AIML</option>
+<option>IOT</option>
+</select>
+</td>
+</tr>
+<tr>
+<td><label class="label">HOBBIES:</label></td>
+<td><input type="checkbox">Singing
+<input type="checkbox">Dancing
+<input type="checkbox">Reading
+<input type="checkbox">Writing
+</td>
+</tr>
+<tr>
+<td><label id="label">ADDRESS</label></td>
+<td><textarea class="input" name="adress" placeholder="enter your permanent address" required=""></textarea></td>
+</tr>
+<tr>
+<td><label>PHOTO</label></td>
+<td><input type="file" name="photo" required=""></td>
+</tr>
+<tr>
+<td colspan="2" style="text-align:center;">
+<input type="submit" id="button" required="">
+</td>
+</tr>
+</tbody></table>
+</form>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
